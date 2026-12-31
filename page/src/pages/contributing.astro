@@ -1,14 +1,19 @@
 ---
 import { Content } from "../../../CONTRIBUTING.md";
 import "../styles/global.css";
+
+// Ensure base URL ends with a slash for proper path joining
+const base = import.meta.env.BASE_URL.endsWith('/') 
+  ? import.meta.env.BASE_URL 
+  : import.meta.env.BASE_URL + '/';
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="mask-icon" href="/favicon.svg" color="#0f62fe" />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
+    <link rel="mask-icon" href={`${base}favicon.svg`} color="#0f62fe" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta
@@ -19,7 +24,7 @@ import "../styles/global.css";
   </head>
   <body>
     <main class="content doc-page">
-      <p class="back"><a href="../">← Back to the list</a></p>
+      <p class="back"><a href={`${base}`}>← Back to the list</a></p>
       <Content />
     </main>
   </body>

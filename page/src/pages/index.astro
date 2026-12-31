@@ -1,14 +1,19 @@
 ---
 import { Content } from "../../../README.md";
 import "../styles/global.css";
+
+// Ensure base URL ends with a slash for proper path joining
+const base = import.meta.env.BASE_URL.endsWith('/') 
+  ? import.meta.env.BASE_URL 
+  : import.meta.env.BASE_URL + '/';
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="mask-icon" href="/favicon.svg" color="#0f62fe" />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
+    <link rel="mask-icon" href={`${base}favicon.svg`} color="#0f62fe" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta
@@ -20,7 +25,7 @@ import "../styles/global.css";
   <body>
     <main class="content list-page">
       <header class="hero">
-        <img class="logo" src="/logo.svg" alt="" width="64" height="64" />
+        <img class="logo" src={`${base}logo.svg`} alt="" width="64" height="64" />
         <h1>Awesome Minimalist Frameworks</h1>
       </header>
       <Content />

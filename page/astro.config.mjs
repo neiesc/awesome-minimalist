@@ -41,6 +41,8 @@ function transformContent() {
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://neiesc.github.io',
+  base: '/awesome-minimalist',
   markdown: {
     processor: unified({ rehypePlugins: [transformContent] }),
   },
