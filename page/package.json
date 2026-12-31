@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",
-    "astro": "^5.10.1",
+    "astro": "^7.5.7",
     "typescript": "^5.3.3"
   }
 }
