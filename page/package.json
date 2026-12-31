@@ -1,5 +1,5 @@
 {
-  "name": "visible-venus",
+  "name": "awesome-minimalist",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -10,8 +10,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.4",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "^7.4.0",
     "astro": "^7.5.7",
-    "typescript": "^5.3.3"
-  }
+    "typescript": "^5.9.3"
+  },
+  "private": true
 }

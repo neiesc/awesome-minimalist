@@ -1,15 +1,18 @@
 # Awesome Minimalist Frameworks
 
-A curated list of awesome resources, pointers, and tips related to minimalist frameworks (simple and lightweight).
-Everything in alphabetical order.
+![Awesome Minimalist Frameworks logo](page/public/logo.svg)
+
+A curated list of minimalist frameworks and libraries — simple, lightweight, and focused on the essentials.
+Every section is sorted alphabetically.
 
 ![Github Created At](https://img.shields.io/github/created-at/neiesc/awesome-minimalist?logo=github&style=for-the-badge)
 ![Last Commit Date](https://img.shields.io/github/last-commit/neiesc/awesome-minimalist?logo=github&style=for-the-badge)
 ![GitHub Repo stars](https://img.shields.io/github/stars/neiesc/awesome-minimalist?logo=github&style=for-the-badge)
 ![Contributors Shield Badge](https://img.shields.io/github/contributors-anon/neiesc/awesome-minimalist?logo=github&style=for-the-badge)
 
-See [More Awesome](https://github.com/0ex/more-awesome).<br>
-See [More about minimalist](CONTRIBUTING.md#what-is-minimalism).
+Minimalism in software means simplicity, efficiency, and avoiding unnecessary complexity. See [More about minimalist](CONTRIBUTING.md#what-is-minimalism).
+
+Every entry follows the same field order: **Name | Repository | Last commit | License | Description**. `---` means unknown or not available.
 
 ## Contents
 - [Database framework for PHP](#database-framework-for-php)
@@ -29,11 +32,7 @@ See [More about minimalist](CONTRIBUTING.md#what-is-minimalism).
 - [Web framework for Ruby](#web-framework-for-ruby)
 - [Web framework for Scala](#web-framework-for-scala)
 
-Every entry follows the same field order: **Name | Repository | Last commit | License | Description**. `---` means unknown or not available.
-
 ## Database framework for PHP
-
-Format: Name | Repository | Last commit | License | Description
 
 - [activerecord](https://bephp.github.io/activerecord/) | [Repository](https://github.com/bephp/activerecord) | ![last-commit](https://badgen.net/github/last-commit/bephp/activerecord) | MIT License | micro activerecord library in PHP(only 400 lines with comments), support chain calls and relations(HAS_ONE, HAS_MANY, BELONGS_TO).
 - [Flourish](http://flourishlib.com/) | [Repository](https://github.com/flourishlib/flourish-classes) | ![last-commit](https://badgen.net/github/last-commit/flourishlib/flourish-classes) | MIT License | The class files for Flourish.
@@ -42,8 +41,6 @@ Format: Name | Repository | Last commit | License | Description
 - [RedBeanPHP 4](http://www.redbeanphp.com/) | [Repository](https://github.com/gabordemooij/redbean) | ![last-commit](https://badgen.net/github/last-commit/gabordemooij/redbean) | BSD License | ORM layer that creates models, config and database on the fly
 
 ## Framework for CSS
-
-Format: Name | Repository | Last commit | License | Description
 
 - [Avalanche](http://colourgarden.net/avalanche/) | [Repository](https://github.com/colourgarden/avalanche/) | ![last-commit](https://badgen.net/github/last-commit/colourgarden/avalanche) | MIT License | Superclean, powerful, responsive, Sass-based, BEM-syntax CSS grid system
 - [Base](http://git.io/base) | [Repository](https://github.com/getbase/base) | ![last-commit](https://badgen.net/github/last-commit/getbase/base) | MIT License | Base - A Rock Solid, Responsive CSS Framework built to work on all devices big, small and in-between.
@@ -77,8 +74,6 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Framework for Front-end JS
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Alpine](https://alpinejs.dev/) | [Repository](https://github.com/alpinejs/alpine) | ![last-commit](https://badgen.net/github/last-commit/alpinejs/alpine) | MIT License | A rugged, minimal framework for composing JavaScript behavior in your markup.
 - [Aura](http://aurajs.com/) | [Repository](https://github.com/aurajs/aura) | ![last-commit](https://badgen.net/github/last-commit/aurajs/aura) | MIT License | A scalable, event-driven JavaScript architecture for developing component-based applications.
 - [C H O O](https://choo.io/) | [Repository](https://github.com/choojs/choo) | ![last-commit](https://badgen.net/github/last-commit/choojs/choo) | MIT License | 🚂🚆 - sturdy 4kb frontend framework
@@ -94,20 +89,14 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for .NET (C#)
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Butterfly Server .NET](http://butterflyserver.io/) | [Repository](https://github.com/firesharkstudios/butterfly-server) | ![last-commit](https://badgen.net/github/last-commit/firesharkstudios/butterfly-server) | MPL License | The Everything is Real-Time C# Backend for Single Page Applications
 
 ## Web framework for C
-
-Format: Name | Repository | Last commit | License | Description
 
 - go-horse | [Repository](https://github.com/gabrielfalcao/go-horse) | ![last-commit](https://badgen.net/github/last-commit/gabrielfalcao/go-horse) | MIT License | Funny, and simple HTTP Server DSL written entirely in C
 - Raphters | [Repository](https://github.com/DanielWaterworth/Raphters) | ![last-commit](https://badgen.net/github/last-commit/DanielWaterworth/Raphters) | GPL 3.0 License | [DEPRECATED] A web framework for C.
 
 ## Web framework for Go
-
-Format: Name | Repository | Last commit | License | Description
 
 - [Beego Framework](http://beego.me/) | [Repository](https://github.com/astaxie/beego) | ![last-commit](https://badgen.net/github/last-commit/astaxie/beego) | Apache License 2.0 | beego is an open-source, high-performance web framework for the Go programming language.
 - chi | [Repository](https://github.com/go-chi/chi) | ![last-commit](https://badgen.net/github/last-commit/go-chi/chi) | MIT License | lightweight, idiomatic and composable router for building Go HTTP services
@@ -118,14 +107,10 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for Haskell
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Scotty](http://hackage.haskell.org/package/scotty) | [Repository](https://github.com/scotty-web/scotty) | ![last-commit](https://badgen.net/github/last-commit/scotty-web/scotty) | BSD 3-Clause License | Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)
 - [Snap](http://snapframework.com/) | [Repository](https://github.com/snapframework/snap) | ![last-commit](https://badgen.net/github/last-commit/snapframework/snap) | BSD 3-Clause License | Top-level package for the official Snap Framework libraries, includes the snaplets API as well as infrastructure for sessions, auth, and templates.
 
 ## Web framework for Java
-
-Format: Name | Repository | Last commit | License | Description
 
 - [Blade](http://bladejava.com/) | [Repository](https://github.com/lets-blade/blade) | ![last-commit](https://badgen.net/github/last-commit/lets-blade/blade) | Apache License 2.0 | Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.
 - [Cloudopt Next](https://next.cloudopt.net/) | [Repository](https://github.com/cloudoptlab/cloudopt-next) | ![last-commit](https://badgen.net/github/last-commit/cloudoptlab/cloudopt-next) | Apache License 2.0 | A simple and modern Java and Kotlin vert.x web framework
@@ -145,22 +130,16 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for JavaScript
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Mithril](https://mithril.js.org/) | [Repository](https://github.com/MithrilJS/mithril.js) | ![last-commit](https://badgen.net/github/last-commit/MithrilJS/mithril.js) | MIT License | A JavaScript Framework for Building Brilliant Applications
 - [Umbrella](http://umbrellajs.com/) | [Repository](https://github.com/franciscop/umbrella) | ![last-commit](https://badgen.net/github/last-commit/franciscop/umbrella) | MIT License | ☂️ Lightweight javascript library for DOM manipulation and events
 - [VanJS](http://vanjs.org/) | [Repository](https://github.com/vanjs-org/van) | ![last-commit](https://badgen.net/github/last-commit/vanjs-org/van) | MIT License | 🍦 VanJS: World's smallest reactive UI framework. Incredibly Powerful, Insanely Small - Everyone can build a useful UI app in an hour.
 
 ## Web framework for Lua
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Lapis](http://leafo.net/lapis/) | [Repository](https://github.com/leafo/lapis) | ![last-commit](https://badgen.net/github/last-commit/leafo/lapis) | MIT License | A web framework for Lua and OpenResty written in MoonScript
 - Vanilla | [Repository](https://github.com/idevz/vanilla) | ![last-commit](https://badgen.net/github/last-commit/idevz/vanilla) | MIT License | An OpenResty Lua MVC Web Framework.
 
 ## Web framework for Node.js
-
-Format: Name | Repository | Last commit | License | Description
 
 - [Blitz.js](https://blitzjs.com) | [Repository](https://github.com/blitz-js/blitz) | ![last-commit](https://badgen.net/github/last-commit/blitz-js/blitz) | MIT License | ⚡️ The Missing Fullstack Toolkit for Next.js.
 - Codekart | [Repository](https://github.com/jojoin/Codekart) | ![last-commit](https://badgen.net/github/last-commit/jojoin/Codekart) | MIT License | Web application framework for Node.js.
@@ -179,14 +158,10 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for Perl
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Dancer](http://www.perldancer.org) | [Repository](https://github.com/PerlDancer/Dancer) | ![last-commit](https://badgen.net/github/last-commit/PerlDancer/Dancer) | Artistic License or GPL 1.0 License | The easiest way to write web applications with Perl (Perl web micro-framework)
 - [Mojolicious](https://mojolicious.org) | [Repository](https://github.com/mojolicious/mojo) | ![last-commit](https://badgen.net/github/last-commit/mojolicious/mojo) | Artistic License 2.0 | ✨ Mojolicious - Perl real-time web framework
 
 ## Web framework for PHP
-
-Format: Name | Repository | Last commit | License | Description
 
 - [AuraPHP](http://auraphp.com/blog/2013/12/12/aura-v2-web-project/) | [Repository](https://github.com/auraphp/Aura.Web_Kernel) | ![last-commit](https://badgen.net/github/last-commit/auraphp/Aura.Web_Kernel) | BSD License | The kernel files for a web project.
 - [Bullet](http://bulletphp.com/) | [Repository](https://github.com/vlucas/bulletphp) | ![last-commit](https://badgen.net/github/last-commit/vlucas/bulletphp) | BSD 3-Clause License | A resource-oriented micro PHP framework.
@@ -216,8 +191,6 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for Python
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Appier](http://appier.hive.pt/) | [Repository](https://github.com/hivesolutions/appier) | ![last-commit](https://badgen.net/github/last-commit/hivesolutions/appier) | Apache License 2.0 | Joyful Python Web App development.
 - [Bottle](http://bottlepy.org/docs/dev/) | [Repository](https://github.com/bottlepy/bottle) | ![last-commit](https://badgen.net/github/last-commit/bottlepy/bottle) | MIT License | bottle.py is a fast and simple micro-framework for python web-applications.
 - [CherryPy](http://www.cherrypy.org/) | [Repository](https://github.com/cherrypy/cherrypy) | ![last-commit](https://badgen.net/github/last-commit/cherrypy/cherrypy) | BSD License | CherryPy is a pythonic, object-oriented HTTP framework. https://cherrypy.dev
@@ -241,8 +214,6 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for Ruby
 
-Format: Name | Repository | Last commit | License | Description
-
 - Busker | [Repository](https://github.com/pachacamac/busker) | ![last-commit](https://badgen.net/github/last-commit/pachacamac/busker) | MIT License | An extremely simple web framework.
 - [Camping](http://camping.io/) | [Repository](https://github.com/camping/camping) | ![last-commit](https://badgen.net/github/last-commit/camping/camping) | MIT License | the 5k pocket full-of-gags web microframework.
 - [Crepe](https://github.com/crepe/crepe) | [Repository](https://github.com/crepe/crepe) | ![last-commit](https://badgen.net/github/last-commit/crepe/crepe) | MIT License | 🥞 The thin API stack.
@@ -263,8 +234,10 @@ Format: Name | Repository | Last commit | License | Description
 
 ## Web framework for Scala
 
-Format: Name | Repository | Last commit | License | Description
-
 - [Finatra](http://finatra.info) | [Repository](https://github.com/twitter/finatra) | ![last-commit](https://badgen.net/github/last-commit/twitter/finatra) | Apache License 2.0 | Fast, testable, Scala services built on TwitterServer and Finagle
 - [Play Framework](http://www.playframework.com/) | [Repository](https://github.com/playframework/playframework) | ![last-commit](https://badgen.net/github/last-commit/playframework/playframework) | Apache License 2.0 | The Community Maintained High Velocity Web Framework For Java and Scala.
 - [Scalatra](http://scalatra.org) | [Repository](https://github.com/scalatra/scalatra) | ![last-commit](https://badgen.net/github/last-commit/scalatra/scalatra) | BSD License | Tiny Scala high-performance, async web framework, inspired by Sinatra
+
+---
+
+Created by [neiesc](https://github.com/neiesc) · Portfolio: [edinei.dev](https://edinei.dev)

@@ -1,0 +1,268 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fbfbfa;
+  --bg-elev: #ffffff;
+  --text: #1d232a;
+  --muted: #667085;
+  --border: #e4e7eb;
+  --accent: #0f62fe;
+  --accent-hover: #0043ce;
+  --code-bg: #f1f3f5;
+  --radius: 10px;
+  --content-width: 1040px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --bg-elev: #161b22;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --accent: #58a6ff;
+    --accent-hover: #79c0ff;
+    --code-bg: #21262d;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.content {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+
+/* Headings */
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  margin: 3rem 0 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 24px;
+}
+
+hr {
+  margin: 2.5rem 0 1rem;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+code {
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  background: var(--code-bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+/* ---------- List page (README) ---------- */
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero .logo {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+}
+
+.hero h1 {
+  margin: 0;
+}
+
+.list-page > h1 {
+  display: none;
+}
+
+.list-page > p {
+  margin: 0.6rem 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.list-page > p:first-of-type {
+  color: var(--text);
+  font-size: 1.05rem;
+  max-width: 70ch;
+}
+
+.list-page > p:has(img) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.25rem 0;
+}
+
+.list-page img {
+  height: 24px;
+  width: auto;
+  vertical-align: middle;
+}
+
+.list-page ul {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list-page li {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.93rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.list-page li:last-child {
+  border-bottom: 0;
+}
+
+.list-page li:hover {
+  background: var(--bg-elev);
+}
+
+.list-page li img[alt="last-commit"] {
+  height: 16px;
+  border-radius: 3px;
+}
+
+.list-page li strong {
+  color: var(--text);
+}
+
+/* Table of contents */
+.list-page h2#contents + ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.list-page h2#contents + ul li {
+  padding: 0;
+  border: 0;
+  font-size: 0.9rem;
+}
+
+.list-page h2#contents + ul li:hover {
+  background: none;
+}
+
+.list-page h2#contents + ul a {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elev);
+  font-size: 0.9rem;
+}
+
+.list-page h2#contents + ul a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ---------- Doc page (CONTRIBUTING) ---------- */
+
+.doc-page {
+  max-width: 780px;
+}
+
+.doc-page .back {
+  margin: 0 0 1.75rem;
+  font-size: 0.9rem;
+}
+
+.doc-page > p,
+.doc-page li {
+  font-size: 0.97rem;
+}
+
+.doc-page p {
+  margin: 0.75rem 0;
+}
+
+.doc-page ul,
+.doc-page ol {
+  margin: 0.75rem 0;
+  padding-left: 1.4rem;
+}
+
+.doc-page li {
+  margin: 0.3rem 0;
+}
+
+.doc-page li > ul {
+  margin: 0.3rem 0 0;
+}
+
+.doc-page blockquote {
+  margin: 1rem 0;
+  padding: 0.25rem 1rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding: 32px 16px 64px;
+  }
+
+  h2 {
+    margin-top: 2.25rem;
+  }
+
+  .list-page li {
+    padding: 0.55rem 0.5rem;
+    font-size: 0.9rem;
+  }
+}
