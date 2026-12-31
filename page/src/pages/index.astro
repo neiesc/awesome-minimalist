@@ -1,16 +1,29 @@
 ---
 import { Content } from "../../../README.md";
+import "../styles/global.css";
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/favicon.svg" color="#0f62fe" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <title>Awesome Minimalist Frameworks (In progress)</title>
+    <meta
+      name="description"
+      content="A curated list of minimalist frameworks and libraries — simple, lightweight, and focused on the essentials."
+    />
+    <title>Awesome Minimalist Frameworks</title>
   </head>
   <body>
-    <Content />
+    <main class="content list-page">
+      <header class="hero">
+        <img class="logo" src="/logo.svg" alt="" width="64" height="64" />
+        <h1>Awesome Minimalist Frameworks</h1>
+      </header>
+      <Content />
+    </main>
   </body>
 </html>

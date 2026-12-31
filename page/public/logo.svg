@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Awesome Minimalist Frameworks</title>
+  <style>
+    .badge { fill: #0f62fe; }
+    .mark { fill: #ffffff; }
+    .mark-soft { fill: #ffffff; opacity: 0.78; }
+    .mark-softest { fill: #ffffff; opacity: 0.55; }
+    @media (prefers-color-scheme: dark) {
+      .badge { fill: #58a6ff; }
+      .mark { fill: #0d1117; }
+      .mark-soft { fill: #0d1117; }
+      .mark-softest { fill: #0d1117; }
+    }
+  </style>
+  <rect class="badge" x="8" y="8" width="112" height="112" rx="30" />
+  <circle class="mark" cx="34" cy="43" r="6" />
+  <rect class="mark" x="50" y="37" width="50" height="12" rx="6" />
+  <circle class="mark-soft" cx="34" cy="64" r="6" />
+  <rect class="mark-soft" x="50" y="58" width="36" height="12" rx="6" />
+  <circle class="mark-softest" cx="34" cy="85" r="6" />
+  <rect class="mark-softest" x="50" y="79" width="22" height="12" rx="6" />
+</svg>
