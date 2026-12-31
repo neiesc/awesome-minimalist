@@ -26,7 +26,7 @@ Ensure the pull request adheres to the following guidelines:
 
 - Submit one link per pull request
   - Use short and descriptive title in the format of `Add example`
-- Add link in the format `- [Example](http://example.com/) - Amazing thing with great stuff`
+- Add link in the format `- [Example](http://example.com/) | [Repository](https://github.com/user/repo) | ![last-commit](https://badgen.net/github/last-commit/user/repo) | MIT License | Amazing thing with great stuff`
   - No closing dot for list items
 - Add a new section if needed
   - Add section description
