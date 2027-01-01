@@ -240,4 +240,4 @@ Every entry follows the same field order: **Name | Repository | Last commit | Li
 
 ---
 
-Created by [neiesc](https://github.com/neiesc) · Portfolio: [edinei.dev](https://edinei.dev)
+Created by [neiesc](https://github.com/neiesc) · See more projects: [edinei.dev](https://edinei.dev)

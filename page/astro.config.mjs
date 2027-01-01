@@ -42,8 +42,8 @@ function transformContent() {
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://edinei.dev",
-  base: "/project/awesome-minimalist",
+  site: "awesome-minimalist.edinei.dev",
+  base: "",
   markdown: {
     processor: unified({ rehypePlugins: [transformContent] }),
   },
